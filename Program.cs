@@ -2,7 +2,7 @@
 
 class Program
 {
-    static void Main(string[] args)
+    static void Main()
     {
         #region Question01
         // a) both has the copy of reference for the same object in the heap
@@ -10,5 +10,15 @@ class Program
         // c) copying a reference means there are two variables has a same reference "address" to same object in heap,
         // while copying an object means create new object with a copy of the data.
         #endregion
+
+        #region Question02 
+
+        #endregion
+
+        #region Question03
+
+        #endregion
+
+
     }
 }
